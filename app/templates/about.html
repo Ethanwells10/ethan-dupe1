@@ -1,7 +1,74 @@
 {% extends "base.html" %}
 
 {% block content %}
-<h1>About</h1>
-<br>
-<p>This website is designed to display example data tables using Pandas and Flask operations. Users can perform basic CRUD operations to add, manipulate, and sort records. A calculation of average points per player will also be available.</p>
+<div class="container">
+    <div class="row justify-content-center">
+        <div class="col-md-10">
+            <div class="card shadow-lg p-5">
+                <h1 class="text-center mb-4">
+                    <i class="fas fa-building me-3"></i>About Morning Market Brief
+                </h1>
+                
+                <div class="row">
+                    <div class="col-md-12 mb-4">
+                        <h3>Our Mission</h3>
+                        <p>Morning Market Brief is your trusted source for comprehensive financial market intelligence. We deliver essential market insights, breaking financial news, and expert analysis to help investors and traders make informed decisions in today's dynamic markets.</p>
+                    </div>
+                </div>
+                
+                <div class="row">
+                    <div class="col-md-6 mb-4">
+                        <h4><i class="fas fa-clock me-2" style="color: var(--light-blue);"></i>Daily Coverage</h4>
+                        <p>Every morning before markets open, we provide:</p>
+                        <ul>
+                            <li>Pre-market analysis and futures outlook</li>
+                            <li>Overnight international market developments</li>
+                            <li>Economic calendar and key events</li>
+                            <li>Earnings previews and analyst updates</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="col-md-6 mb-4">
+                        <h4><i class="fas fa-chart-pie me-2" style="color: var(--light-blue);"></i>Market Sectors</h4>
+                        <p>Comprehensive coverage across:</p>
+                        <ul>
+                            <li>Equities (Large, Mid, and Small Cap)</li>
+                            <li>Fixed Income and Bond Markets</li>
+                            <li>Commodities and Energy</li>
+                            <li>Foreign Exchange (Forex)</li>
+                            <li>Cryptocurrency and Digital Assets</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="row">
+                    <div class="col-md-12 mb-4">
+                        <h3>What Sets Us Apart</h3>
+                        <div class="row">
+                            <div class="col-md-4 text-center mb-3">
+                                <i class="fas fa-tachometer-alt fa-2x mb-2" style="color: var(--light-blue);"></i>
+                                <h5>Real-Time Data</h5>
+                                <p>Live market feeds and instant alerts on significant market movements.</p>
+                            </div>
+                            <div class="col-md-4 text-center mb-3">
+                                <i class="fas fa-users fa-2x mb-2" style="color: var(--light-blue);"></i>
+                                <h5>Expert Analysis</h5>
+                                <p>Insights from seasoned market professionals and financial analysts.</p>
+                            </div>
+                            <div class="col-md-4 text-center mb-3">
+                                <i class="fas fa-mobile-alt fa-2x mb-2" style="color: var(--light-blue);"></i>
+                                <h5>Accessible Format</h5>
+                                <p>Clean, mobile-friendly design for easy reading on any device.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="text-center mt-4">
+                    <p class="lead">Join thousands of investors who start their day with Morning Market Brief.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
 {% endblock %}

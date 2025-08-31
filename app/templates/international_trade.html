@@ -1,0 +1,322 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container">
+    <div class="text-center mb-5">
+        <h1><i class="fas fa-globe me-3"></i>International Trade</h1>
+        <p class="lead">Global trade flows, currency movements, and international market analysis</p>
+    </div>
+
+    <!-- Trade Balance Overview -->
+    <div class="row mb-5">
+        <div class="col-12">
+            <div class="card">
+                <div class="card-body">
+                    <h3 class="mb-4"><i class="fas fa-balance-scale me-2" style="color: var(--dark-blue);"></i>U.S. Trade Balance</h3>
+                    <div class="row">
+                        <div class="col-md-4 text-center mb-3">
+                            <div class="card">
+                                <div class="card-body">
+                                    <h5>Trade Deficit</h5>
+                                    <h3 class="text-danger">-$68.9B</h3>
+                                    <small class="text-muted">November 2024</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 text-center mb-3">
+                            <div class="card">
+                                <div class="card-body">
+                                    <h5>Exports</h5>
+                                    <h3 class="text-success">$267.9B</h3>
+                                    <small class="text-success">+0.8% MoM</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 text-center mb-3">
+                            <div class="card">
+                                <div class="card-body">
+                                    <h5>Imports</h5>
+                                    <h3 class="text-warning">$336.8B</h3>
+                                    <small class="text-danger">+1.2% MoM</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Major Trading Partners -->
+    <div class="row mb-5">
+        <div class="col-md-6">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h4><i class="fas fa-handshake me-2" style="color: var(--dark-blue);"></i>Top U.S. Trading Partners</h4>
+                    <div class="table-responsive mt-3">
+                        <table class="table table-striped">
+                            <thead>
+                                <tr>
+                                    <th>Country</th>
+                                    <th>Total Trade</th>
+                                    <th>Balance</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>🇨🇳 China</strong></td>
+                                    <td style="color: #000000;"><strong>$758.4B</strong></td>
+                                    <td class="text-danger">-$382.9B</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>🇲🇽 Mexico</strong></td>
+                                    <td style="color: #000000;"><strong>$807.1B</strong></td>
+                                    <td class="text-danger">-$152.4B</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>🇨🇦 Canada</strong></td>
+                                    <td style="color: #000000;"><strong>$779.6B</strong></td>
+                                    <td class="text-danger">-$64.3B</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>🇯🇵 Japan</strong></td>
+                                    <td style="color: #000000;"><strong>$320.2B</strong></td>
+                                    <td class="text-danger">-$67.8B</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>🇩🇪 Germany</strong></td>
+                                    <td style="color: #000000;"><strong>$280.8B</strong></td>
+                                    <td class="text-danger">-$84.1B</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h4><i class="fas fa-shipping-fast me-2" style="color: var(--dark-blue);"></i>Trade Categories</h4>
+                    <div class="mt-3">
+                        <h6>Top Exports</h6>
+                        <div class="list-group list-group-flush">
+                            <div class="list-group-item d-flex justify-content-between">
+                                <span>Petroleum Products</span>
+                                <strong style="color: #000000;">$45.2B</strong>
+                            </div>
+                            <div class="list-group-item d-flex justify-content-between">
+                                <span>Aircraft & Parts</span>
+                                <strong style="color: #000000;">$38.7B</strong>
+                            </div>
+                            <div class="list-group-item d-flex justify-content-between">
+                                <span>Machinery</span>
+                                <strong style="color: #000000;">$35.1B</strong>
+                            </div>
+                        </div>
+                        <h6 class="mt-4">Top Imports</h6>
+                        <div class="list-group list-group-flush">
+                            <div class="list-group-item d-flex justify-content-between">
+                                <span>Consumer Electronics</span>
+                                <strong style="color: #000000;">$52.8B</strong>
+                            </div>
+                            <div class="list-group-item d-flex justify-content-between">
+                                <span>Crude Oil</span>
+                                <strong style="color: #000000;">$41.3B</strong>
+                            </div>
+                            <div class="list-group-item d-flex justify-content-between">
+                                <span>Automobiles</span>
+                                <strong style="color: #000000;">$39.6B</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Currency Exchange Rates -->
+    <div class="row mb-5">
+        <div class="col-12">
+            <div class="card">
+                <div class="card-body">
+                    <h3 class="mb-4"><i class="fas fa-dollar-sign me-2" style="color: var(--dark-blue);"></i>Major Currency Exchange Rates</h3>
+                    <div class="row">
+                        <div class="col-md-3 mb-3">
+                            <div class="card text-center">
+                                <div class="card-body">
+                                    <h5>EUR/USD</h5>
+                                    <h4 style="color: #000000;">1.0892</h4>
+                                    <span class="badge badge-success">+0.23%</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-3">
+                            <div class="card text-center">
+                                <div class="card-body">
+                                    <h5>GBP/USD</h5>
+                                    <h4 style="color: #000000;">1.2645</h4>
+                                    <span class="badge badge-danger">-0.15%</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-3">
+                            <div class="card text-center">
+                                <div class="card-body">
+                                    <h5>USD/JPY</h5>
+                                    <h4 style="color: #000000;">151.23</h4>
+                                    <span class="badge badge-success">+0.45%</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-3">
+                            <div class="card text-center">
+                                <div class="card-body">
+                                    <h5>USD/CNY</h5>
+                                    <h4 style="color: #000000;">7.2856</h4>
+                                    <span class="badge badge-danger">-0.12%</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Global Economic Indicators -->
+    <div class="row mb-5">
+        <div class="col-md-6">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h4><i class="fas fa-chart-area me-2" style="color: var(--dark-blue);"></i>Global GDP Growth</h4>
+                    <div class="table-responsive mt-3">
+                        <table class="table">
+                            <thead>
+                                <tr>
+                                    <th>Region/Country</th>
+                                    <th>2024 Growth</th>
+                                    <th>2025 Forecast</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>🌍 Global</strong></td>
+                                    <td>3.2%</td>
+                                    <td>3.1%</td>
+                                </tr>
+                                <tr>
+                                    <td>🇺🇸 United States</td>
+                                    <td>2.8%</td>
+                                    <td>2.1%</td>
+                                </tr>
+                                <tr>
+                                    <td>🇪🇺 Euro Area</td>
+                                    <td>0.8%</td>
+                                    <td>1.2%</td>
+                                </tr>
+                                <tr>
+                                    <td>🇨🇳 China</td>
+                                    <td>5.2%</td>
+                                    <td>4.5%</td>
+                                </tr>
+                                <tr>
+                                    <td>🇯🇵 Japan</td>
+                                    <td>0.9%</td>
+                                    <td>1.0%</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h4><i class="fas fa-fire me-2" style="color: var(--dark-blue);"></i>Global Inflation Rates</h4>
+                    <div class="table-responsive mt-3">
+                        <table class="table">
+                            <thead>
+                                <tr>
+                                    <th>Country</th>
+                                    <th>Current Rate</th>
+                                    <th>Trend</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>🇺🇸 United States</td>
+                                    <td>3.2%</td>
+                                    <td><i class="fas fa-arrow-down text-success"></i></td>
+                                </tr>
+                                <tr>
+                                    <td>🇪🇺 Euro Area</td>
+                                    <td>2.4%</td>
+                                    <td><i class="fas fa-arrow-down text-success"></i></td>
+                                </tr>
+                                <tr>
+                                    <td>🇬🇧 United Kingdom</td>
+                                    <td>4.6%</td>
+                                    <td><i class="fas fa-arrow-up text-danger"></i></td>
+                                </tr>
+                                <tr>
+                                    <td>🇨🇦 Canada</td>
+                                    <td>3.1%</td>
+                                    <td><i class="fas fa-minus text-warning"></i></td>
+                                </tr>
+                                <tr>
+                                    <td>🇦🇺 Australia</td>
+                                    <td>4.1%</td>
+                                    <td><i class="fas fa-arrow-down text-success"></i></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Trade Policy Updates -->
+    <div class="row">
+        <div class="col-12">
+            <div class="card">
+                <div class="card-body">
+                    <h3 class="mb-4"><i class="fas fa-gavel me-2" style="color: var(--dark-blue);"></i>Recent Trade Policy & Developments</h3>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h5><i class="fas fa-scroll me-1"></i> Active Trade Agreements</h5>
+                            <ul class="list-unstyled">
+                                <li class="mb-2">
+                                    <strong>USMCA</strong> - United States-Mexico-Canada Agreement
+                                    <br><small class="text-muted">Replaces NAFTA, effective July 2020</small>
+                                </li>
+                                <li class="mb-2">
+                                    <strong>CPTPP</strong> - Comprehensive and Progressive Trans-Pacific Partnership
+                                    <br><small class="text-muted">11-country trade deal in Asia-Pacific</small>
+                                </li>
+                                <li class="mb-2">
+                                    <strong>RCEP</strong> - Regional Comprehensive Economic Partnership
+                                    <br><small class="text-muted">World's largest trade agreement by GDP</small>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h5><i class="fas fa-exclamation-triangle me-1"></i> Trade Tensions & Tariffs</h5>
+                            <div class="alert alert-warning">
+                                <strong>China-US Trade Relations</strong>
+                                <p class="mb-0">Ongoing negotiations on technology transfer, intellectual property, and market access continue to impact bilateral trade flows.</p>
+                            </div>
+                            <div class="alert alert-info">
+                                <strong>WTO Reforms</strong>
+                                <p class="mb-0">World Trade Organization modernization discussions focus on dispute resolution and digital trade governance.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

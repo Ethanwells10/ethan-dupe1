@@ -1,0 +1,270 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container">
+    <div class="text-center mb-5">
+        <h1><i class="fas fa-chart-bar me-3"></i>Economic Indicators</h1>
+        <p class="lead">Key economic metrics driving market sentiment and policy decisions</p>
+    </div>
+
+    <!-- Key Economic Metrics -->
+    <div class="row mb-5">
+        <div class="col-md-3 mb-4">
+            <div class="card text-center">
+                <div class="card-body">
+                    <i class="fas fa-percentage fa-2x mb-3" style="color: var(--dark-blue);"></i>
+                    <h5>Federal Funds Rate</h5>
+                    <h3 style="color: #000000;">5.25%</h3>
+                    <small class="text-muted">Last updated: Dec 2024</small>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3 mb-4">
+            <div class="card text-center">
+                <div class="card-body">
+                    <i class="fas fa-arrow-up fa-2x mb-3" style="color: #dc3545;"></i>
+                    <h5>Inflation Rate (CPI)</h5>
+                    <h3 style="color: #000000;">3.2%</h3>
+                    <small class="text-muted">Year-over-year</small>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3 mb-4">
+            <div class="card text-center">
+                <div class="card-body">
+                    <i class="fas fa-users fa-2x mb-3" style="color: #28a745;"></i>
+                    <h5>Unemployment Rate</h5>
+                    <h3 style="color: #000000;">3.8%</h3>
+                    <small class="text-muted">December 2024</small>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3 mb-4">
+            <div class="card text-center">
+                <div class="card-body">
+                    <i class="fas fa-chart-line fa-2x mb-3" style="color: var(--dark-blue);"></i>
+                    <h5>GDP Growth</h5>
+                    <h3 style="color: #000000;">2.4%</h3>
+                    <small class="text-muted">Annualized Q3 2024</small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Employment Data -->
+    <div class="row mb-5">
+        <div class="col-md-6">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h4><i class="fas fa-briefcase me-2" style="color: var(--dark-blue);"></i>Employment Report</h4>
+                    <div class="row mt-4">
+                        <div class="col-6">
+                            <div class="text-center">
+                                <h5>Non-Farm Payrolls</h5>
+                                <h3 class="text-success">+216K</h3>
+                                <small class="text-muted">December 2024</small>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="text-center">
+                                <h5>Labor Force Participation</h5>
+                                <h3 style="color: #000000;">63.2%</h3>
+                                <small class="text-muted">December 2024</small>
+                            </div>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="row">
+                        <div class="col-6">
+                            <div class="text-center">
+                                <h5>Average Hourly Earnings</h5>
+                                <h3 class="text-success">+4.1%</h3>
+                                <small class="text-muted">Year-over-year</small>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="text-center">
+                                <h5>Job Openings</h5>
+                                <h3 style="color: #000000;">8.7M</h3>
+                                <small class="text-muted">November 2024</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h4><i class="fas fa-shopping-cart me-2" style="color: var(--dark-blue);"></i>Consumer Data</h4>
+                    <div class="row mt-4">
+                        <div class="col-6">
+                            <div class="text-center">
+                                <h5>Consumer Confidence</h5>
+                                <h3 class="text-success">110.7</h3>
+                                <small class="text-muted">December 2024</small>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="text-center">
+                                <h5>Retail Sales</h5>
+                                <h3 class="text-success">+0.7%</h3>
+                                <small class="text-muted">Month-over-month</small>
+                            </div>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="row">
+                        <div class="col-6">
+                            <div class="text-center">
+                                <h5>Personal Savings Rate</h5>
+                                <h3 style="color: #000000;">4.2%</h3>
+                                <small class="text-muted">November 2024</small>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="text-center">
+                                <h5>Consumer Spending</h5>
+                                <h3 class="text-success">+0.4%</h3>
+                                <small class="text-muted">Month-over-month</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Manufacturing & Business -->
+    <div class="row mb-5">
+        <div class="col-md-4">
+            <div class="card text-center h-100">
+                <div class="card-body">
+                    <h4><i class="fas fa-industry me-2" style="color: var(--dark-blue);"></i>Manufacturing PMI</h4>
+                    <div class="display-4 my-3" style="color: #000000;">49.2</div>
+                    <div class="progress mb-3">
+                        <div class="progress-bar bg-warning" role="progressbar" style="width: 49%"></div>
+                    </div>
+                    <p class="text-muted">Below 50 indicates contraction</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card text-center h-100">
+                <div class="card-body">
+                    <h4><i class="fas fa-handshake me-2" style="color: var(--dark-blue);"></i>Services PMI</h4>
+                    <div class="display-4 my-3" style="color: #000000;">52.7</div>
+                    <div class="progress mb-3">
+                        <div class="progress-bar bg-success" role="progressbar" style="width: 53%"></div>
+                    </div>
+                    <p class="text-muted">Above 50 indicates expansion</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card text-center h-100">
+                <div class="card-body">
+                    <h4><i class="fas fa-building me-2" style="color: var(--dark-blue);"></i>Business Investment</h4>
+                    <div class="display-4 my-3" style="color: #000000;">+1.8%</div>
+                    <div class="progress mb-3">
+                        <div class="progress-bar bg-success" role="progressbar" style="width: 65%"></div>
+                    </div>
+                    <p class="text-muted">Quarterly growth rate</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Housing Market -->
+    <div class="row mb-5">
+        <div class="col-12">
+            <div class="card">
+                <div class="card-body">
+                    <h3 class="mb-4"><i class="fas fa-home me-2" style="color: var(--dark-blue);"></i>Housing Market Indicators</h3>
+                    <div class="row">
+                        <div class="col-md-3 text-center">
+                            <h5>Existing Home Sales</h5>
+                            <h4 class="text-danger">-2.8%</h4>
+                            <small class="text-muted">Month-over-month</small>
+                        </div>
+                        <div class="col-md-3 text-center">
+                            <h5>New Home Sales</h5>
+                            <h4 class="text-success">+5.4%</h4>
+                            <small class="text-muted">Month-over-month</small>
+                        </div>
+                        <div class="col-md-3 text-center">
+                            <h5>Housing Starts</h5>
+                            <h4 class="text-success">+14.8%</h4>
+                            <small class="text-muted">Month-over-month</small>
+                        </div>
+                        <div class="col-md-3 text-center">
+                            <h5>30-Year Mortgage Rate</h5>
+                            <h4 style="color: #000000;">6.95%</h4>
+                            <small class="text-muted">Current average</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Upcoming Economic Events -->
+    <div class="row">
+        <div class="col-12">
+            <div class="card">
+                <div class="card-body">
+                    <h3 class="mb-4"><i class="fas fa-calendar-alt me-2" style="color: var(--dark-blue);"></i>Upcoming Economic Events</h3>
+                    <div class="table-responsive">
+                        <table class="table table-striped">
+                            <thead>
+                                <tr>
+                                    <th>Date</th>
+                                    <th>Time</th>
+                                    <th>Event</th>
+                                    <th>Forecast</th>
+                                    <th>Previous</th>
+                                    <th>Impact</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Jan 3, 2025</td>
+                                    <td>10:00 AM</td>
+                                    <td>ISM Manufacturing PMI</td>
+                                    <td>49.0</td>
+                                    <td>48.4</td>
+                                    <td><span class="badge badge-warning">Medium</span></td>
+                                </tr>
+                                <tr>
+                                    <td>Jan 5, 2025</td>
+                                    <td>8:30 AM</td>
+                                    <td>Non-Farm Payrolls</td>
+                                    <td>200K</td>
+                                    <td>227K</td>
+                                    <td><span class="badge badge-danger">High</span></td>
+                                </tr>
+                                <tr>
+                                    <td>Jan 10, 2025</td>
+                                    <td>8:30 AM</td>
+                                    <td>Consumer Price Index</td>
+                                    <td>3.3%</td>
+                                    <td>3.2%</td>
+                                    <td><span class="badge badge-danger">High</span></td>
+                                </tr>
+                                <tr>
+                                    <td>Jan 15, 2025</td>
+                                    <td>8:30 AM</td>
+                                    <td>Retail Sales</td>
+                                    <td>0.5%</td>
+                                    <td>0.7%</td>
+                                    <td><span class="badge badge-warning">Medium</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

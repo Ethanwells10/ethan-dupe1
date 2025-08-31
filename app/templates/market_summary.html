@@ -1,0 +1,208 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container">
+    <div class="text-center mb-5">
+        <h1><i class="fas fa-chart-area me-3"></i>Market Summary</h1>
+        <p class="lead">Real-time overview of major market indices and trading activity</p>
+    </div>
+
+    <!-- Major Indices -->
+    <div class="row mb-5">
+        <div class="col-12">
+            <div class="card">
+                <div class="card-body">
+                    <h3 class="mb-4"><i class="fas fa-trending-up me-2" style="color: var(--dark-blue);"></i>Major U.S. Indices</h3>
+                    <div class="row">
+                        <div class="col-md-3 mb-3">
+                            <div class="card text-center">
+                                <div class="card-body">
+                                    <h5>S&P 500</h5>
+                                    <h3 style="color: #000000;">4,485.23</h3>
+                                    <span class="badge badge-success">+1.24% (+55.32)</span>
+                                    <small class="d-block mt-1 text-muted">Volume: 2.8B</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-3">
+                            <div class="card text-center">
+                                <div class="card-body">
+                                    <h5>NASDAQ</h5>
+                                    <h3 style="color: #000000;">13,872.47</h3>
+                                    <span class="badge badge-danger">-0.89% (-124.56)</span>
+                                    <small class="d-block mt-1 text-muted">Volume: 4.2B</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-3">
+                            <div class="card text-center">
+                                <div class="card-body">
+                                    <h5>DOW JONES</h5>
+                                    <h3 style="color: #000000;">34,792.76</h3>
+                                    <span class="badge badge-success">+0.56% (+193.24)</span>
+                                    <small class="d-block mt-1 text-muted">Volume: 298M</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 mb-3">
+                            <div class="card text-center">
+                                <div class="card-body">
+                                    <h5>RUSSELL 2000</h5>
+                                    <h3 style="color: #000000;">1,892.45</h3>
+                                    <span class="badge badge-success">+2.15% (+39.87)</span>
+                                    <small class="d-block mt-1 text-muted">Volume: 892M</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Market Sectors -->
+    <div class="row mb-5">
+        <div class="col-md-6">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h4><i class="fas fa-industry me-2" style="color: var(--dark-blue);"></i>Top Performing Sectors</h4>
+                    <div class="list-group list-group-flush">
+                        <div class="list-group-item d-flex justify-content-between align-items-center">
+                            Technology
+                            <span class="badge badge-success">+2.34%</span>
+                        </div>
+                        <div class="list-group-item d-flex justify-content-between align-items-center">
+                            Healthcare
+                            <span class="badge badge-success">+1.87%</span>
+                        </div>
+                        <div class="list-group-item d-flex justify-content-between align-items-center">
+                            Financial Services
+                            <span class="badge badge-success">+1.45%</span>
+                        </div>
+                        <div class="list-group-item d-flex justify-content-between align-items-center">
+                            Consumer Discretionary
+                            <span class="badge badge-success">+0.92%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h4><i class="fas fa-arrow-down me-2" style="color: #dc3545;"></i>Worst Performing Sectors</h4>
+                    <div class="list-group list-group-flush">
+                        <div class="list-group-item d-flex justify-content-between align-items-center">
+                            Energy
+                            <span class="badge badge-danger">-2.78%</span>
+                        </div>
+                        <div class="list-group-item d-flex justify-content-between align-items-center">
+                            Real Estate
+                            <span class="badge badge-danger">-1.95%</span>
+                        </div>
+                        <div class="list-group-item d-flex justify-content-between align-items-center">
+                            Utilities
+                            <span class="badge badge-danger">-1.23%</span>
+                        </div>
+                        <div class="list-group-item d-flex justify-content-between align-items-center">
+                            Materials
+                            <span class="badge badge-danger">-0.67%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Market Movers -->
+    <div class="row mb-5">
+        <div class="col-12">
+            <div class="card">
+                <div class="card-body">
+                    <h3 class="mb-4"><i class="fas fa-fire me-2" style="color: var(--dark-blue);"></i>Today's Most Active Stocks</h3>
+                    <div class="table-responsive">
+                        <table class="table table-striped">
+                            <thead>
+                                <tr>
+                                    <th>Symbol</th>
+                                    <th>Company</th>
+                                    <th>Price</th>
+                                    <th>Change</th>
+                                    <th>Volume</th>
+                                    <th>Market Cap</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>AAPL</strong></td>
+                                    <td>Apple Inc.</td>
+                                    <td style="color: #000000;"><strong>$182.34</strong></td>
+                                    <td class="text-success">+2.45%</td>
+                                    <td style="color: #000000;">58.2M</td>
+                                    <td style="color: #000000;">$2.87T</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>MSFT</strong></td>
+                                    <td>Microsoft Corp.</td>
+                                    <td style="color: #000000;"><strong>$378.92</strong></td>
+                                    <td class="text-success">+1.67%</td>
+                                    <td style="color: #000000;">42.1M</td>
+                                    <td style="color: #000000;">$2.81T</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>NVDA</strong></td>
+                                    <td>NVIDIA Corp.</td>
+                                    <td style="color: #000000;"><strong>$445.67</strong></td>
+                                    <td class="text-danger">-3.21%</td>
+                                    <td style="color: #000000;">75.8M</td>
+                                    <td style="color: #000000;">$1.09T</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>TSLA</strong></td>
+                                    <td>Tesla Inc.</td>
+                                    <td style="color: #000000;"><strong>$234.56</strong></td>
+                                    <td class="text-success">+4.89%</td>
+                                    <td style="color: #000000;">89.3M</td>
+                                    <td style="color: #000000;">$743B</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>AMZN</strong></td>
+                                    <td>Amazon.com Inc.</td>
+                                    <td style="color: #000000;"><strong>$145.78</strong></td>
+                                    <td class="text-success">+1.23%</td>
+                                    <td style="color: #000000;">34.7M</td>
+                                    <td style="color: #000000;">$1.52T</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Market Fear & Greed -->
+    <div class="row">
+        <div class="col-md-6 mb-4">
+            <div class="card text-center">
+                <div class="card-body">
+                    <h4><i class="fas fa-thermometer-half me-2" style="color: var(--dark-blue);"></i>Fear & Greed Index</h4>
+                    <div class="display-1 my-3" style="color: #000000;">62</div>
+                    <h5 class="text-warning">GREED</h5>
+                    <p class="text-muted">Market sentiment indicator based on multiple factors</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6 mb-4">
+            <div class="card text-center">
+                <div class="card-body">
+                    <h4><i class="fas fa-chart-line me-2" style="color: var(--dark-blue);"></i>VIX (Volatility)</h4>
+                    <div class="display-1 my-3" style="color: #000000;">18.42</div>
+                    <h5>LOW VOLATILITY</h5>
+                    <p class="text-muted">Measures expected market volatility over 30 days</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
